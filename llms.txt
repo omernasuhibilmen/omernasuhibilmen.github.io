@@ -1,6 +1,6 @@
 # Ömer Nasûhi Bilmen — Makaleler Arşivi
 
-> Ömer Nasûhi Bilmen'in (1883-1971) 1911-1963 arasında Osmanlıca ve Türkçe süreli yayınlarda neşredilmiş 51 makalesinin tam metni. Osmanlıca kelimeler TDV İslâm Ansiklopedisi (DİA) transkripsiyon alfabesiyle gösterilmiştir (ḥ ḫ s̱ ẕ ṣ ż ṭ ẓ ġ ḳ; ayn ʿ, hemze ʾ; uzun ünlüler â î û, ḳ ve ġ'den sonra ā ī ū).
+> Ömer Nasûhi Bilmen'in (1883-1971) 1911-1963 arasında Osmanlıca ve Türkçe süreli yayınlarda neşredilmiş 50 makalesinin tam metni. Osmanlıca kelimeler TDV İslâm Ansiklopedisi (DİA) transkripsiyon alfabesiyle gösterilmiştir (ḥ ḫ s̱ ẕ ṣ ż ṭ ẓ ġ ḳ; ayn ʿ, hemze ʾ; uzun ünlüler â î û, ḳ ve ġ'den sonra ā ī ū).
 
 Müellif: Ömer Nasûhi Bilmen — Osmanlı’nın son, Cumhuriyet’in ilk dönem
 ulemâsından fakih, müfessir ve kelâmcı; İstanbul müftüsü (1943-1960) ve
@@ -24,7 +24,7 @@ Lisans: metinler kamuya açıktır; alıntılarken kaynak gösteriniz.
 - [Ḳurʾân-ı Kerîm’i Tedḳīḳ: Nûr Âyetlerinin Meʾâl-i ʿÂlîsi ve Tefsîri](https://omernasuhibilmen.github.io/articles/nur-ayetleri-tefsiri-kasim-3.html): Hilâl, 2. cilt, 21. sayı, 1 Kasım 1961. Türkçe.
 - [Ḳurʾân-ı Kerîm’i Tedḳīḳ: Nûr Âyetlerinin Meʾâl-i ʿÂlîsi Tefsîri II](https://omernasuhibilmen.github.io/articles/nur-ayetleri-tefsiri-ekim-2.html): Hilâl, 2. cilt, 20. sayı, 1 Ekim 1961. Türkçe.
 - [Nûr Âyetlerinin Meʾâl-i ʿÂlîsi ve Tefsîri I](https://omernasuhibilmen.github.io/articles/nur-ayetleri-tefsiri-eylu-l-1.html): Hilâl, 2. cilt, 19. sayı, 1 Eylül 1961. Türkçe.
-- [İslâm’da Demokrasi](https://omernasuhibilmen.github.io/articles/islamda-demokrasi-omer-nasuhi-bilmen.html): Selâmet, 205. sayı, 1 Eylül 1959. Türkçe.
+- [İslâm’da Demokrasi](https://omernasuhibilmen.github.io/articles/islamda-demokrasi-omer-nasuhi-bilmen.html): Sebîlürreşâd, 9. cilt, 205. sayı, 1 Eylül 1959. Türkçe.
 - [Amerikalıların Suʾâllerine Cevâb VII](https://omernasuhibilmen.github.io/articles/amerikalilara-cevap-7.html): Sebîlürreşâd, 10. cilt, 233. sayı, 20 Kasım 1956. Türkçe.
 - [Amerikalıların Suʾâllerine Cevâb VI](https://omernasuhibilmen.github.io/articles/amerikalilara-cevap-6.html): Sebîlürreşâd, 10. cilt, 232. sayı, 10 Kasım 1956. Türkçe.
 - [Amerikalıların Suʾâllerine Cevâb V](https://omernasuhibilmen.github.io/articles/amerikalilara-cevap-5--ekim-.html): Sebîlürreşâd, 10. cilt, 231. sayı, 20 Ekim 1956. Türkçe.
@@ -33,14 +33,13 @@ Lisans: metinler kamuya açıktır; alıntılarken kaynak gösteriniz.
 - [Amerikalıların Suʾâllerine Cevâb III](https://omernasuhibilmen.github.io/articles/amerikalilara-cevap-3--eylu-l-2-.html): Sebîlürreşâd, 10. cilt, 229. sayı, 20 Eylül 1956. Türkçe.
 - [Amerikalıların Suʾâllerine Cevâb II](https://omernasuhibilmen.github.io/articles/amerikalilara-cevap--eylu-l-.html): Sebîlürreşâd, 10. cilt, 228. sayı, 10 Eylül 1956. Türkçe.
 - [Amerikalıların Suʾâllerine Cevâb I](https://omernasuhibilmen.github.io/articles/amerikalilarin-suallerine-cevap--eylu-l-.html): Sebîlürreşâd, 10. cilt, 227. sayı, 10 Ağustos 1956. Türkçe.
-- [Amerikalıların Suʾâllerine Cevâb](https://omernasuhibilmen.github.io/articles/amerikalilarin-suallerine-cevap--agustos-.html): Sebîlürreşâd, 10. cilt, 227. sayı, 1 Ağustos 1956. Türkçe.
 - [Ḫayır ve Şer](https://omernasuhibilmen.github.io/articles/hayir-ve-s-er.html): İslâm’ın Nûru, 1. cilt, 8. sayı, 1 Aralık 1951. Türkçe.
 - [Târîḫî Fıḳhın Mâhiyyeti ve Fâʾideleri](https://omernasuhibilmen.github.io/articles/tarihi-fikih.html): İslâm’ın Nûru, 1. cilt, 7. sayı, 1 Kasım 1951. Türkçe.
 - [İmâm Ahmed Bin Hanbel'in Müctehidler Arasındaki Mevḳiʿi](https://omernasuhibilmen.github.io/articles/imam-ahmet-bin-hanbel.html): İslâm’ın Nûru, 1. cilt, 4. sayı, 1 Ağustos 1951. Türkçe.
 - [Ḥaḳīḳī Bir Dînin Mâhiyyeti](https://omernasuhibilmen.github.io/articles/hakiki-bir-dinin-mahiyeti.html): İslâm Yolu, 2. cilt, 6. sayı, 1 Ağustos 1951. Türkçe.
 - [İmâm Şafiînin Müctehitler Arasındaki Mevḳiʿi](https://omernasuhibilmen.github.io/articles/imam-s-afii.html): İslâm’ın Nûru, 1. cilt, 3. sayı, 1 Temmuz 1951. Türkçe.
 - [İmâm Mâlikinin Müctehidler Arasındaki Mevḳiʿi](https://omernasuhibilmen.github.io/articles/imam-malik.html): İslâm’ın Nûru, 1. cilt, 1 Haziran 1951. Türkçe.
-- [İmâmı Âzamın Müctehitler Arasındaki Mevḳiʿi1](https://omernasuhibilmen.github.io/articles/imami-azamin-muctehitler-arasindaki-mevk.html): İslâm’ın Nûru, 1. cilt, 1. sayı, 20 Nisan 1951. Türkçe.
+- [İmâmı Âzamın Müctehitler Arasındaki Mevḳiʿi](https://omernasuhibilmen.github.io/articles/imami-azamin-muctehitler-arasindaki-mevk.html): İslâm’ın Nûru, 1. cilt, 1. sayı, 20 Nisan 1951. Türkçe.
 - [Ḥâʾizi Secde-i Tilâveti](https://omernasuhibilmen.github.io/articles/haizi-secde.html): İslâm-Türk Ansiklopedisi Muhitülmaarif Mecmuası, 1. cilt, 15. sayı, 20 Haziran 1941. Türkçe.
 - [Tevḥîd Bari](https://omernasuhibilmen.github.io/articles/tevhid-bari.html): Mahfil, 5. cilt, 59. sayı, 1 Nisan 1925. Osmanlı Türkçesi.
 - [İntişâr-ı İslâm Târîḫî](https://omernasuhibilmen.github.io/articles/intis-ari-islam.html): Sebîlürreşâd, 25. cilt, 635. sayı, 22 Ocak 1925. Osmanlı Türkçesi.

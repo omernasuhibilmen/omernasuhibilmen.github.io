@@ -157,7 +157,7 @@
   var KELIME_RE = /[A-Za-zÇĞİIŞÖÜçğışöüÂÎÛâîûĀĪŪāīū\u0300-\u036f\u1e00-\u1eff\u02bf\u02be'’]+/g;
 
   function heceleDugum(kok) {
-    var atla = 'h1,h2,h3,[dir="rtl"],.arapca,.kunye,code,pre';
+    var atla = 'h1,h2,h3,[lang="en"],[dir="rtl"],.arapca,.kunye,code,pre';
     var gez = document.createTreeWalker(kok, NodeFilter.SHOW_TEXT, {
       acceptNode: function (n) {
         var ust = n.parentElement;
