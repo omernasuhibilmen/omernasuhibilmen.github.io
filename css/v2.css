@@ -18,6 +18,7 @@
   --olcu-xs: clamp(.8125rem, .78rem + .17vw, .875rem);
   --olcu-sm: clamp(.875rem, .84rem + .18vw, .9375rem);
   --olcu-md: clamp(1rem, .96rem + .2vw, 1.0625rem);
+  --olcu-okuma: clamp(1rem, .92rem + .38vw, 1.25rem);   /* geniş ekranda büyür */
   --olcu-lg: clamp(1.125rem, 1.07rem + .28vw, 1.25rem);
   --olcu-xl: clamp(1.3rem, 1.18rem + .6vw, 1.6rem);
   --olcu-2xl: clamp(1.6rem, 1.35rem + 1.2vw, 2.25rem);
@@ -30,7 +31,7 @@
   --yuvarlak: 3px;
   --yuvarlak-sm: 3px;
   --olcu-genislik: 1140px;
-  --okuma-genislik: 33rem;
+  --okuma-genislik: 52rem;
 
   --gecis: 180ms cubic-bezier(.2, .6, .35, 1);
 }
@@ -370,7 +371,7 @@ main { flex: 1 0 auto; }
 }
 
 /* metin gövdesi */
-.metin { font-size: calc(var(--olcu-md) * var(--metin-olcek, 1)); }
+.metin { font-size: calc(var(--olcu-okuma) * var(--metin-olcek, 1)); }
 .metin > * + * { margin-top: var(--bosluk-4); }
 .metin p {
   text-wrap: pretty;
@@ -391,7 +392,7 @@ main { flex: 1 0 auto; }
   font-size: var(--olcu-xl); margin-top: var(--bosluk-7);
   padding-top: var(--bosluk-2); letter-spacing: -.01em;
 }
-.metin h3 { font-size: var(--olcu-lg); margin-top: var(--bosluk-6); }
+.metin h3 { font-size: 1.12em; margin-top: var(--bosluk-6); }
 .metin blockquote {
   margin-inline: 0; padding-inline-start: var(--bosluk-5);
   color: var(--murekkep-2);
@@ -457,6 +458,7 @@ main { flex: 1 0 auto; }
 
 /* imza */
 .imza {
+  font-size: var(--olcu-okuma);
   margin-top: var(--bosluk-6); font-style: italic; color: var(--murekkep-2);
   text-align: end;
 }
